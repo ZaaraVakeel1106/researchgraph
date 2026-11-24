@@ -1,4 +1,7 @@
+
 # ResearchGraph
+
+SXAQJ2
 
 ResearchGraph searches OpenAlex and turns retrieved scholarly works into a bounded graph of papers, authors, affiliations, topics, and source relationships. Citation arrows run from a citing work to a referenced work. OpenAlex outages are reported; the application does not substitute sample research records.
 
