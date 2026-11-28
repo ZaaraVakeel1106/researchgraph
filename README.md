@@ -4,26 +4,25 @@
 SXAQJ2
 
 # ResearchGraph
-### Follow the ideas. Discover the connections. Explore the research.
+### Follow the Ideas. Discover the Connections. Explore the Research.
 
 <p align="center">
-  **An interactive, graph-powered scholarly discovery platform that transforms academic literature into a connected, explorable research landscape.**
+  <strong>An interactive, graph-powered scholarly discovery platform that transforms academic literature into a connected, explorable research landscape.</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=flat-square&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Graph_Analytics-NetworkX-3776AB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Data-OpenAlex-6C63FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Visualization-Cytoscape.js-E8B931?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Active_Development-2E8B57?style=flat-square" />
+  <img src="https://img.shields.io/badge/Python-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Graph_Analytics-NetworkX-3776AB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data-OpenAlex-6C63FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Visualization-Cytoscape.js-E8B931?style=for-the-badge" />
 </p>
 
 ---
 
-## The idea behind ResearchGraph
+## The Idea Behind ResearchGraph
 
-Research is connected. The tools we use to explore it often aren't.
+**Research is connected. The tools we use to explore it often aren't.**
 
 Finding academic papers is relatively easy. Understanding how those papers influence one another, which researchers collaborate, how institutions connect, and how ideas evolve across a field is considerably harder.
 
@@ -37,9 +36,9 @@ It transforms real scholarly records into an interactive network of papers, auth
 
 ---
 
-## What makes ResearchGraph different?
+## Why ResearchGraph?
 
-| Traditional paper discovery | ResearchGraph |
+| Traditional Paper Discovery | ResearchGraph |
 |---|---|
 | Displays papers as search results | Represents research as an interconnected graph |
 | Focuses on individual publications | Explores relationships between scholarly entities |
@@ -51,9 +50,9 @@ ResearchGraph brings these capabilities together in one research workspace.
 
 ---
 
-## Explore the platform
+## Platform Features
 
-### 01 — Discover scholarly literature
+### 1. Discover Scholarly Literature
 
 Search for a research topic, question, or paper title and retrieve actual scholarly records from OpenAlex.
 
@@ -64,7 +63,7 @@ Search for a research topic, question, or paper title and retrieve actual schola
 - Expand the collection through pagination.
 - Add selected papers to the research graph.
 
-### 02 — Explore the research graph
+### 2. Explore the Research Graph
 
 Turn a collection of academic records into an interactive heterogeneous network.
 
@@ -77,28 +76,28 @@ ResearchGraph represents four major entity types:
 
 Different relationships connect these entities, including citations, authorship, affiliations, and topic associations.
 
-Explore different graph perspectives:
+**Explore different graph perspectives:**
 
-| Graph mode | What it reveals |
+| Graph Mode | What It Reveals |
 |---|---|
 | Landscape | The broader relationship network of papers, people, institutions, and topics |
 | Citation | Directed citation relationships between papers |
-| Author collaboration | Researchers connected through shared publications |
-| Topic network | Topics connected through co-occurrence in publications |
+| Author Collaboration | Researchers connected through shared publications |
+| Topic Network | Topics connected through co-occurrence in publications |
 
-The platform also supports bounded graph scopes:
+**Choose how deeply to explore:**
 
 - **Core Only:** Explore the initial collection of retrieved papers.
 - **Core + Related:** Expand the graph with selected references and related works.
 - **Explore Full Network:** Further expand the network with a bounded set of citing works.
 
-The graph is deliberately bounded to keep retrieval and visualization manageable. It represents the retrieved scholarly records, not the entirety of global academic literature.
+The graph is deliberately bounded to keep retrieval and visualization manageable. It represents retrieved scholarly records, not the entirety of global academic literature.
 
-### 03 — Analyse research networks
+### 3. Analyse Research Networks
 
 ResearchGraph applies graph-theoretic algorithms to uncover structural patterns in the retrieved network.
 
-| Algorithm / measure | Purpose |
+| Algorithm / Measure | Purpose |
 |---|---|
 | PageRank | Estimates structural importance within the directed citation network |
 | Degree Centrality | Measures how connected an entity is |
@@ -109,9 +108,9 @@ ResearchGraph applies graph-theoretic algorithms to uncover structural patterns 
 
 These measures help users investigate network structure rather than relying exclusively on publication counts.
 
-**An important distinction:** Network centrality describes structural position in the retrieved graph. It does not independently establish the scientific quality, correctness, or impact of a publication.
+**Important:** Network centrality describes structural position in the retrieved graph. It does not independently establish the scientific quality, correctness, or impact of a publication.
 
-### 04 — Study individual papers
+### 4. Study Individual Papers
 
 Open a dedicated paper study view containing:
 
@@ -126,7 +125,7 @@ Open a dedicated paper study view containing:
 
 Move from the overall research landscape into the details of an individual publication without losing the broader discovery context.
 
-### 05 — Build a personal research library
+### 5. Build a Personal Research Library
 
 Keep useful research organized in one workspace.
 
@@ -136,7 +135,7 @@ Keep useful research organized in one workspace.
 - Revisit saved publications.
 - Export references in BibTeX format.
 
-### 06 — Investigate research connections
+### 6. Investigate Research Connections
 
 ResearchGraph also provides a research-signals exploration interface for investigating structural connections between selected research areas.
 
@@ -144,11 +143,11 @@ It uses retrieved network relationships to help users explore possible connectio
 
 ---
 
-## Graph theory at the heart of ResearchGraph
+## Graph Theory at the Heart of ResearchGraph
 
 Graph theory is not simply used to draw the network. It provides the mathematical foundation for representing and analysing scholarly relationships.
 
-### 1. Mathematical representation
+### 1. Mathematical Representation
 
 The network is represented as:
 
@@ -165,7 +164,7 @@ ResearchGraph uses a heterogeneous, attributed graph with multiple vertex types 
 
 A paper, an author, an institution, and a topic can all be represented as vertices, while their scholarly relationships become edges.
 
-### 2. Directed citation networks
+### 2. Directed Citation Networks
 
 Citation relationships have a meaningful direction.
 
@@ -177,7 +176,7 @@ This means Paper A cites Paper B.
 
 Preserving this direction allows the system to construct a directed citation graph and perform citation-based network analysis.
 
-### 3. Centrality analysis
+### 3. Centrality Analysis
 
 **Degree Centrality**
 
@@ -207,13 +206,13 @@ PR(v)=\frac{1-d}{N}
 
 Estimates structural importance using incoming links and the importance of their source vertices. ResearchGraph uses a damping factor of \(d=0.85\).
 
-### 4. Community detection
+### 4. Community Detection
 
 The platform uses greedy modularity optimization to identify groups of densely interconnected vertices.
 
 This helps reveal clusters and structural organization in the retrieved research network.
 
-### 5. Shortest-path analysis
+### 5. Shortest-Path Analysis
 
 The platform supports directed shortest-path queries over a bounded citation graph.
 
@@ -229,7 +228,7 @@ This makes it possible to investigate citation chains between selected publicati
 
 ---
 
-## System architecture
+## System Architecture
 
 ResearchGraph follows a client-server architecture with a dedicated graph-processing layer.
 
@@ -248,7 +247,7 @@ flowchart TD
     B --> I["Cytoscape.js Visualization"]
 ```
 
-### How the system works
+### How the System Works
 
 1. The user submits a research query through the frontend.
 2. The backend sends a request to OpenAlex.
@@ -261,30 +260,30 @@ flowchart TD
 
 ---
 
-## Technology stack
+## Technology Stack
 
 | Layer | Technology | Role |
 |---|---|---|
 | Frontend | React | Component-based user interface |
-| Frontend language | TypeScript | Type-safe application development |
-| Development/build | Vite | Frontend development server and build tooling |
+| Frontend Language | TypeScript | Type-safe application development |
+| Development / Build | Vite | Frontend development server and build tooling |
 | Styling | CSS, Tailwind CSS | User interface styling |
-| Graph visualization | Cytoscape.js | Interactive network rendering |
+| Graph Visualization | Cytoscape.js | Interactive network rendering |
 | Backend | Python | Application and graph-processing logic |
-| API framework | FastAPI | REST API development |
-| API server | Uvicorn | Runs the backend application |
-| Data validation | Pydantic | Request and response validation |
-| HTTP integration | HTTPX | Communication with OpenAlex |
-| Scholarly data | OpenAlex API | Academic metadata and relationships |
-| Graph processing | NetworkX | Graph construction and algorithms |
+| API Framework | FastAPI | REST API development |
+| API Server | Uvicorn | Runs the backend application |
+| Data Validation | Pydantic | Request and response validation |
+| HTTP Integration | HTTPX | Communication with OpenAlex |
+| Scholarly Data | OpenAlex API | Academic metadata and relationships |
+| Graph Processing | NetworkX | Graph construction and algorithms |
 | Database | SQLite | Workspace persistence |
 | ORM | SQLAlchemy | Database interaction |
 | Testing | Pytest | Backend test suite |
-| Version control | Git and GitHub | Source control and collaboration |
+| Version Control | Git and GitHub | Source control and collaboration |
 
 ---
 
-## Project structure
+## Project Structure
 
 ```text
 researchgraph/
@@ -324,11 +323,11 @@ researchgraph/
 └── README.md
 ```
 
-*Note: This is a conceptual overview of the main project areas; consult the repository for the exact current file structure.*
+*This is a conceptual overview of the main project areas; consult the repository for the exact current file structure.*
 
 ---
 
-## Getting started
+## Getting Started
 
 ### Prerequisites
 
@@ -337,14 +336,14 @@ researchgraph/
 - An OpenAlex API key.
 - Git.
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/ZaaraVakeel1106/researchgraph.git
 cd researchgraph
 ```
 
-### 2. Set up the backend
+### 2. Set Up the Backend
 
 Create a virtual environment:
 
@@ -364,7 +363,7 @@ Install dependencies:
 pip install -r backend/requirements.txt
 ```
 
-### 3. Configure environment variables
+### 3. Configure Environment Variables
 
 Create `backend/.env` and configure:
 
@@ -389,7 +388,7 @@ CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
 
 Keep your actual API key private. Never commit `.env` to GitHub.
 
-### 4. Run the backend
+### 4. Run the Backend
 
 From the project root:
 
@@ -401,9 +400,9 @@ python run.py
 The backend is available at:
 
 - API: `http://127.0.0.1:8000`
-- API documentation: `http://127.0.0.1:8000/docs`
+- API Documentation: `http://127.0.0.1:8000/docs`
 
-### 5. Run the frontend
+### 5. Run the Frontend
 
 Open a second terminal:
 
@@ -421,7 +420,7 @@ Both servers must remain running while using the application.
 
 ---
 
-## Example: Exploring a research field
+## Example: Exploring a Research Field
 
 Try searching for:
 
@@ -444,25 +443,23 @@ The result is a connected view of the retrieved research landscape rather than j
 
 ---
 
-## Design philosophy
+## Design Philosophy
 
-ResearchGraph is built around three principles:
-
-**1. Relationships over isolated records**
+**Relationships Over Isolated Records**
 
 A paper becomes more informative when its citations, authors, affiliations, and topics can be explored together.
 
-**2. Evidence-backed exploration**
+**Evidence-Backed Exploration**
 
 Scholarly metadata is retrieved from OpenAlex. The platform aims to keep its graph grounded in identifiable source records.
 
-**3. Explainable network measures**
+**Explainable Network Measures**
 
 Graph analytics are presented as measurements of the retrieved network, not as unquestionable judgments about scientific quality.
 
 ---
 
-## Current limitations
+## Current Limitations
 
 ResearchGraph deliberately distinguishes implemented functionality from future possibilities.
 
@@ -475,7 +472,7 @@ ResearchGraph deliberately distinguishes implemented functionality from future p
 
 ---
 
-## Future scope
+## Future Scope
 
 Potential directions for further development include:
 
@@ -489,7 +486,7 @@ Potential directions for further development include:
 
 ---
 
-## Why ResearchGraph matters
+## Why ResearchGraph Matters
 
 Academic discovery should not stop at finding a relevant paper.
 
@@ -501,9 +498,13 @@ ResearchGraph brings these relationships into one interactive environment by com
 
 ---
 
-## Built with curiosity, graph theory, and a love for connected ideas.
-
-**ResearchGraph — Follow the ideas behind the paper.**
-
-[GitHub Repository](https://github.com/ZaaraVakeel1106/researchgraph) · [OpenAlex](https://openalex.org/) · [NetworkX](https://networkx.org/) · [Cytoscape.js](https://js.cytoscape.org/)
-
+<p align="center">
+  <strong>Built with curiosity, graph theory, and a love for connected ideas.</strong>
+  <br/><br/>
+  <strong>ResearchGraph — Follow the ideas behind the paper.</strong>
+  <br/><br/>
+  <a href="https://github.com/ZaaraVakeel1106/researchgraph">GitHub Repository</a> ·
+  <a href="https://openalex.org/">OpenAlex</a> ·
+  <a href="https://networkx.org/">NetworkX</a> ·
+  <a href="https://js.cytoscape.org/">Cytoscape.js</a>
+</p>
