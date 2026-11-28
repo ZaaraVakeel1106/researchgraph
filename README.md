@@ -30,6 +30,9 @@ The platform retrieves scholarly metadata from OpenAlex and transforms it into a
 ResearchGraph brings literature discovery, graph exploration, analytical insights, and personal research organization into a unified workspace.
 
 ---
+## Project Links
+
+- **Live Demo Video:** [Watch ResearchGraph in Action](https://drive.google.com/file/d/1U15viCgCCXGUIq8QXddbaalUOZxoe9UR/view?usp=sharing)
 
 ## Key Features
 
